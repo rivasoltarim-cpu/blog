@@ -35,6 +35,7 @@ Bu yapı; içerik pazarlaması, sosyal medya zamanlaması, veri analizi, raporla
 ## Rivasol ® Blog
 
 <!-- BLOG-POST-LIST:START -->
+- 📌 [Kırmızı Kaliforniya Solucanı Maması Nedir? Kilogram Hesabı](https://www.rivasol.com.tr/blog/fermente-solucan-mamasi-nedir-dogru-boy-nasil-secilir) - *30 November 2026*
 - 📌 [1000 Litre Sıvı Solucan Gübresi ile Büyük İşletme Rehberi](https://www.rivasol.com.tr/blog/1000-litre-sivi-solucan-gubresi-ile-buyuk-isletme-rehberi) - *27 November 2026*
 - 📌 [Elma ve Ayva Depoda Neden Kararır? Hasat Olgunluğu Rehberi](https://www.rivasol.com.tr/blog/elma-ve-ayva-depoda-neden-kararir-hasat-olgunlugu-rehberi) - *17 November 2026*
 - 📌 [Ceviz Ne Zaman Toplanır? Kabuğu Siyahlatma 24 Saatte Başlar](https://www.rivasol.com.tr/blog/ceviz-ne-zaman-toplanir-kabuk-kararmasi-ve-hasat-rehberi) - *13 November 2026*
