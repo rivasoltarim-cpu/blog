@@ -38,6 +38,7 @@ Web sitesi: https://www.rivasol.com.tr
 
 ## Blog (son yazılar)
 
+- [Don Vuran Bitki Kurtarılır mı? İlk 72 Saatte Yapılacaklar](https://www.rivasol.com.tr/blog/don-vuran-bitki-kurtarilir-mi-ilk-72-saatte-yapilacaklar): 2026-12-08
 - [Şilempe (Vinasse) Nedir? Nerede, Nasıl Kullanılır?](https://www.rivasol.com.tr/blog/silempe-vinasse-20-litre-nedir-nerede-nasil-kullanilir): 2026-12-04
 - [Kırmızı Kaliforniya Solucanı Maması Nedir? Kilogram Hesabı](https://www.rivasol.com.tr/blog/fermente-solucan-mamasi-nedir-dogru-boy-nasil-secilir): 2026-11-30
 - [1000 Litre Sıvı Solucan Gübresi ile Büyük İşletme Rehberi](https://www.rivasol.com.tr/blog/1000-litre-sivi-solucan-gubresi-ile-buyuk-isletme-rehberi): 2026-11-27
@@ -67,7 +68,6 @@ Web sitesi: https://www.rivasol.com.tr
 - [Bağda Hasat Sonrası Gübreleme: Eylül'de Göz Programı](https://www.rivasol.com.tr/blog/bagda-hasat-sonrasi-gubreleme-eylul): 2026-08-29
 - [Salon Çiçekleri Yaprak Pörsümesi Neden Olur? Klima Şoku Çözümü](https://www.rivasol.com.tr/blog/salon-cicekleri-yaprak-porsumesi-klimali-odada-bitki-bakimi): 2026-08-26
 - [Üzüm Salkımlarında Çiçek Silmesi ve Tane Dökülmesi Çözümü](https://www.rivasol.com.tr/blog/uzum-salkimlarinda-cicek-silmesi-ve-tane-dokulmesi-neden-olur): 2026-08-23
-- [Deve Tabanı Yaprak Sararması Nasıl Geçer? (Doğal Çözüm)](https://www.rivasol.com.tr/blog/monstera-yapraklari-neden-sararir-7-adimda-kurtarma-yolu): 2026-08-20
 
 ## Optional
 
