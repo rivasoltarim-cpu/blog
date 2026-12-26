@@ -38,6 +38,7 @@ Web sitesi: https://www.rivasol.com.tr
 
 ## Blog (son yazılar)
 
+- [Odun Külünün Bitkilere Faydaları ve Zararları](https://www.rivasol.com.tr/blog/odun-kulu-gubre-olur-mu-sobanin-kulu-bahceye-dokulurmu): 2026-12-26
 - [Mandalina Ne Zaman Toplanır? Kabuk Rengi Olgunluğu Göstermez](https://www.rivasol.com.tr/blog/mandalina-ne-zaman-toplanir-kabuk-rengi-olgunlugu-gostermez): 2026-12-20
 - [Kış Aylarında Salon Çiçeklerine Gübre Verilir mi? (Doz Tablosu)](https://www.rivasol.com.tr/blog/kisin-ev-bitkisi-gubrelenir-mi-4-istisna-ve-siklik-tablosu): 2026-12-16
 - [Kahve Telvesi Gübre Olur mu? Yumurta ve Muz Kabuğu Gerçeği](https://www.rivasol.com.tr/blog/kahve-telvesi-gubre-olur-mu-yumurta-ve-muz-kabugu-gercegi): 2026-12-12
@@ -67,7 +68,6 @@ Web sitesi: https://www.rivasol.com.tr
 - [Sera Toprağı Nasıl Yenilenir? Sezon Sonu Rehberi](https://www.rivasol.com.tr/blog/sera-toprak-yenileme-sezon-sonu): 2026-09-09
 - [Zeytinde Yağ Oranı Nasıl Artırılır? Hasada 6 Hafta Kala](https://www.rivasol.com.tr/blog/zeytinde-yag-orani-nasil-artirilir-hasat-oncesi): 2026-09-07
 - [Sonbahar Yapraklarından 8 Haftada Kompost Nasıl Yapılır?](https://www.rivasol.com.tr/blog/sonbahar-yapraklarindan-kompost-8-hafta): 2026-09-04
-- [Nar Neden Çatlıyor? Çatlamayı Önlemenin 10 Kuralı](https://www.rivasol.com.tr/blog/nar-neden-catliyor-onlem): 2026-09-01
 
 ## Optional
 
